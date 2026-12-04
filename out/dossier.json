@@ -1,0 +1,22 @@
+{
+  "title": "Starlane Salvage",
+  "entrypoint": "game/index.html",
+  "files": [
+    {
+      "path": "game/README.md",
+      "bytes": 2333
+    },
+    {
+      "path": "game/index.html",
+      "bytes": 1484
+    },
+    {
+      "path": "game/src/main.js",
+      "bytes": 15038
+    },
+    {
+      "path": "game/src/world.js",
+      "bytes": 5955
+    }
+  ]
+}

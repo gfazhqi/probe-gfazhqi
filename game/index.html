@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Starlane Salvage</title>
+<style>
+  :root { color-scheme: dark; }
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #05060c;
+    overflow: hidden;
+    overscroll-behavior: none;
+    font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+    color: #e8ecf5;
+  }
+  /* dvh handles the mobile URL bar; vh fallback for older browsers */
+  #game { display: block; width: 100vw; height: 100vh; height: 100dvh; touch-action: none; }
+
+  #hud {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    margin: 0;
+    white-space: pre;
+    font: 600 15px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: 0.02em;
+    color: #cfe0ff;
+    text-shadow: 0 1px 3px #000;
+    pointer-events: none;
+  }
+
+  #status {
+    position: fixed;
+    left: 50%;
+    bottom: 14px;
+    transform: translateX(-50%);
+    max-width: min(92vw, 640px);
+    text-align: center;
+    font-size: 13px;
+    color: rgba(200, 212, 234, 0.82);
+    text-shadow: 0 1px 3px #000;
+    pointer-events: none;
+  }
+
+  @media (max-width: 560px) {
+    #hud { font-size: 13px; }
+    #status { font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+  <canvas id="game" aria-label="Starlane Salvage playfield"></canvas>
+  <pre id="hud"></pre>
+  <div id="status"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
